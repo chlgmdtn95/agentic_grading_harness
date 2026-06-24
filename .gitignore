@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+**/.DS_Store
+*.swp
+.claude/
+**/.claude/
+.env
+.env.*
+
+# Per-assignment data (student PII, scores, model output — never commit)
+assignments/*/pre/raw/
+assignments/*/pre/data/
+assignments/*/pre/critique/*.csv
+assignments/*/pre/critique/*.json
+**/pre/data/ai_conversations/
+assignments/*/grade/runs/
+**/responses/raw/
+assignments/*/post/reports/
+assignments/*/post/final/_archive_*/
+assignments/*/post/final/*.xlsx
+assignments/*/post/final/*.csv
+assignments/*/post/final/*.html
+assignments/*/post/final/**/*.xlsx
+assignments/*/post/final/**/*.csv
+assignments/*/post/final/**/*.html
+**/~$*.xlsx
+
+# Keep these per-assignment artifacts in git
+!assignments/*/CLAUDE.md
+!assignments/*/pre/rubric.json
+!assignments/*/pre/rubric_source.json
+!assignments/*/pre/scripts/
+!assignments/*/grade/prompts/
+!assignments/*/grade/scripts/
+!assignments/*/post/scripts/
